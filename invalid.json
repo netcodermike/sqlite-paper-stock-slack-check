@@ -1,0 +1,26 @@
+{
+  "asOf": "2026-12-08",
+  "through": "2026-12-11",
+  "stock": [
+    {
+      "stockId": "A3-cotton",
+      "onHand": 100
+    },
+    {
+      "stockId": "SRA3-matte",
+      "onHand": 45
+    },
+    {
+      "stockId": "A4-linen",
+      "onHand": 18
+    }
+  ],
+  "movements": [
+    {
+      "stockId": "Unknown",
+      "kind": "reserve",
+      "sheets": 4,
+      "due": "2026-12-09"
+    }
+  ]
+}

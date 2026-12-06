@@ -1,0 +1,39 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "sample": "sample.json",
+  "invalid": "invalid.json",
+  "expected": [
+    [
+      "A3-cotton",
+      10,
+      -10,
+      "2026-12-10",
+      [
+        30,
+        -10,
+        10
+      ]
+    ],
+    [
+      "A4-linen",
+      18,
+      18,
+      null,
+      []
+    ],
+    [
+      "SRA3-matte",
+      36,
+      36,
+      null,
+      [
+        36
+      ]
+    ]
+  ],
+  "setup": "",
+  "arguments": []
+}

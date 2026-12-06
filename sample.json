@@ -1,0 +1,56 @@
+{
+  "asOf": "2026-12-08",
+  "through": "2026-12-11",
+  "stock": [
+    {
+      "stockId": "A3-cotton",
+      "onHand": 100
+    },
+    {
+      "stockId": "SRA3-matte",
+      "onHand": 45
+    },
+    {
+      "stockId": "A4-linen",
+      "onHand": 18
+    }
+  ],
+  "movements": [
+    {
+      "stockId": "A3-cotton",
+      "due": "2026-12-11",
+      "kind": "receive",
+      "sheets": 20
+    },
+    {
+      "stockId": "A3-cotton",
+      "due": "2026-12-09",
+      "kind": "reserve",
+      "sheets": 70
+    },
+    {
+      "stockId": "A3-cotton",
+      "due": "2026-12-10",
+      "kind": "reserve",
+      "sheets": 40
+    },
+    {
+      "stockId": "A3-cotton",
+      "due": "2026-12-12",
+      "kind": "receive",
+      "sheets": 100
+    },
+    {
+      "stockId": "SRA3-matte",
+      "due": "2026-12-10",
+      "kind": "reserve",
+      "sheets": 24
+    },
+    {
+      "stockId": "SRA3-matte",
+      "due": "2026-12-10",
+      "kind": "receive",
+      "sheets": 15
+    }
+  ]
+}
